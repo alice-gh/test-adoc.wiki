@@ -1,0 +1,13 @@
+== Overview
+
+The plugin consists of three extensions:
+
+`Jekyll::Converters::AsciiDocConverter`::
+  Converts AsciiDoc files to HTML
+`Jekyll::Generators::AsciiDocPreprocessor`::
+  Promotes select AsciiDoc attributes to Jekyll front matter (e.g., title, author, page-layout)
+`Jekyll::Filters.asciidocify`::
+  A Liquid filter for converting AsciiDoc content to HTML using the AsciiDocConverter
+
+These extensions are loaded automatically when the jekyll-asciidoc is required.
+
